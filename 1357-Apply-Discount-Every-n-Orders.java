@@ -37,10 +37,10 @@ class Cashier {
             total=total+amount[i]*set.get(product[i]);
         }
         if(ch==1){
-            System.out.println(total);
-             System.out.println("bef");
+            //System.out.println(total);
+             //System.out.println("bef");
             total=total*((100-discount)/100.0);
-             System.out.println(total);
+             //System.out.println(total);
         }
         return total;
         
